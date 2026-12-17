@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <link rel="stylesheet" href="./css/styles.css" />
+    <title>Cart - Exclusive E-Commerce Website</title>
+  </head>
+  <body>
+    <div class="top_nav">
+      <div class="container top_nav_container">
+        <div class="top_nav_wrapper">
+          <p class="tap_nav_p">
+            Summer Sale For All Swim Suits And Free Express Delivery - OFF 50%!
+          </p>
+          <a href="./index.html#product-catalog" class="top_nav_link">SHOP NOW</a>
+        </div>
+      </div>
+    </div>
+    <nav class="nav">
+      <div class="container nav_container">
+        <a href="./index.html" class="nav_logo">EXCLUSIVE</a>
+        <ul class="nav_list">
+          <li class="nav_item"><a href="./index.html" class="nav_link">Home</a></li>
+          <li class="nav_item"><a href="./index.html#about" class="nav_link">About</a></li>
+          <li class="nav_item"><a href="./index.html#contact" class="nav_link">Contact</a></li>
+          <li class="nav_item"><a href="#signup" class="nav_link signup_link">Sign up</a></li>
+        </ul>
+        <div class="nav_items">
+          <form action="#" class="nav_form" role="search">
+            <input
+              type="text"
+              class="nav_input"
+              placeholder="Search products..."
+              aria-label="Search products" />
+            <button type="submit" class="nav_search_button" aria-label="Search">
+              <img src="./image/search.png" alt="" class="nav_search" />
+            </button>
+          </form>
+          <a href="./index.html#wishlist" class="nav_heart_button" aria-label="View wishlist">
+            <img src="./image/heart.png" alt="" class="nav_heart" />
+          </button>
+          <a href="./cart.html" class="nav_cart_link" aria-label="Shopping cart">
+            <img src="./image/cart.png" alt="" class="nav_cart" />
+          </a>
+        </div>
+        <button class="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-navigation">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="w-6 h-6">
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+    <nav class="mobile_nav mobile_nav_hide" id="mobile-navigation">
+      <ul class="mobile_nav_list">
+        <li class="mobile_nav_item">
+          <a href="./index.html" class="mobile_nav_link">Home</a>
+        </li>
+        <li class="mobile_nav_item">
+          <a href="./index.html#about" class="mobile_nav_link">About</a>
+        </li>
+        <li class="mobile_nav_item">
+          <a href="./index.html#contact" class="mobile_nav_link">Contact</a>
+        </li>
+        <li class="mobile_nav_item">
+          <a href="#signup" class="mobile_nav_link signup_link">Sign Up</a>
+        </li>
+        <li class="mobile_nav_item">
+          <a href="./index.html#wishlist" class="mobile_nav_link">Wishlist</a>
+        </li>
+        <li class="mobile_nav_item">
+          <a href="./cart.html" class="mobile_nav_link">Cart</a>
+        </li>
+      </ul>
+    </nav>
+
+    <section class="section">
+      <div class="container">
+        <div class="cart">
+          <div class="cart_header">
+            <p>Product ID</p>
+            <p>Product</p>
+            <p>Quantity</p>
+            <p>Price</p>
+            <p>Total</p>
+            <p>Action</p>
+          </div>
+          <div class="cart-items"></div>
+          <div class="cart_empty" hidden>
+            <h2>Your cart is empty</h2>
+            <p>Find something you love and it will appear here.</p>
+            <a class="container_btn_a" href="./index.html#product-catalog">Continue shopping</a>
+          </div>
+          <div class="cart_summary">
+            <a class="cart_continue" href="./index.html#product-catalog">Continue shopping</a>
+            <div class="cart_summary_card">
+              <h2>Cart total</h2>
+              <p><span>Items</span><strong class="cart_item_count">0 items</strong></p>
+              <p><span>Subtotal</span><strong class="cart_subtotal">$0.00</strong></p>
+              <p><span>Shipping</span><strong>Calculated at checkout</strong></p>
+              <p class="cart_grand_total"><span>Total</span><strong class="cart_total_amount">$0.00</strong></p>
+              <small>Checkout is not available in this demo storefront.</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer_container">
+        <div class="footer_item" id="contact">
+          <a href="./index.html" class="footer_logo">Exclusive</a>
+          <div class="footer_p">
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+            Exercitationem fuga harum voluptate?
+          </div>
+        </div>
+        <div class="footer_item">
+          <h3 class="footer_item_titl">Support</h3>
+          <ul class="footer_list">
+            <li class="li footer_list_item">Stockholm, Sweden</li>
+            <li class="li footer_list_item">email@gmail.com</li>
+            <li class="li footer_list_item">+46 123 456 78</li>
+            <li class="li footer_list_item">+46 72 345 67</li>
+          </ul>
+        </div>
+        <div class="footer_item">
+          <h3 class="footer_item_titl">Support</h3>
+          <ul class="footer_list">
+            <li class="li footer_list_item">Account</li>
+            <li class="li footer_list_item">Login / Register</li>
+            <li class="li footer_list_item">Cart</li>
+            <li class="li footer_list_item">Shop</li>
+          </ul>
+        </div>
+        <div class="footer_item">
+          <h3 class="footer_item_titl">Support</h3>
+          <ul class="footer_list">
+            <li class="li footer_list_item">Privacy policy</li>
+            <li class="li footer_list_item">Terms of use</li>
+            <li class="li footer_list_item">FAQ's</li>
+            <li class="li footer_list_item">Contact</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer_bottom">
+        <div class="container footer_bottom_container">
+          <p class="footer_copy">
+            Copyright Exclusive 2023. All right reserved
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="./js/store.js"></script>
+    <script src="./js/cart.js"></script>
+  </body>
+</html>
